@@ -2,6 +2,8 @@
 
 Project for the Computational Methods in Physics course at the University of Milan, June 2026. Together with the other team we built a small decentralized exchange on a local Ethereum blockchain (Ganache), and then we competed against them for five days: the team with the most PayCoin at the end wins. The point of the game was finding the best strategy, and that included finding and using the weak points of the other team's contracts and bots.
 
+Everything ran on a local test network with tokens that had no real value: no real money or real crypto-assets were involved.
+
 Team A: Giorgio Venerucci and Alessandro Reverberi.
 Team B: Tommaso Nobili, Ali Arfat Haroon and another student.
 
